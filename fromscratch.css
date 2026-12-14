@@ -1,0 +1,87 @@
+
+/* Main page */
+body {
+    background-color: #e9eee5;
+    color: #243b2b;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+}
+
+/* Main heading */
+h1 {
+    background-color: darkgreen;
+    color: white;
+    padding: 30px;
+    margin: 0;
+}
+
+h2 {
+    color: darkgreen;
+}
+
+/* Navigation */
+.navigation {
+    background-color: white;
+    padding: 15px;
+}
+
+.navigation a {
+    color: darkgreen;
+    text-decoration: none;
+    margin: 10px;
+}
+
+/* Introduction */
+.intro {
+    background-color: #c6d8c0;
+    padding: 30px;
+    margin: 20px;
+}
+
+/* Other sections */
+.section {
+    background-color: white;
+    padding: 25px;
+    margin: 20px;
+    border: 1px solid darkgreen;
+}
+
+/* Lists */
+
+/* Lists */
+ol {
+    display: inline-block;
+    text-align: left;
+    padding-left: 20px;
+}
+
+ol ul {
+    display: block;
+    text-align: left;
+    padding-left: 0;
+    margin-left: 0;
+    list-style-position: inside;
+}
+
+/* Images */
+img {
+    margin: 15px;
+    max-width: 90%;
+}
+
+/* Video and Tableau */
+iframe {
+    max-width: 100%;
+}
+
+/* Footer */
+.footer {
+    background-color: darkgreen;
+    color: white;
+    padding: 20px;
+}
+
+.footer a {
+    color: white;
+}
